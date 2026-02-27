@@ -1,0 +1,17 @@
+{
+  "name": "puppy-pals-daycare-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static marketing website for a puppy daycare.",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "puppy",
+    "daycare",
+    "marketing-site",
+    "static"
+  ],
+  "author": "",
+  "license": "MIT"
+}
